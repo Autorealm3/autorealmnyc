@@ -188,13 +188,8 @@ const CARS = [
     g1:"#080808", g2:"#181818", acc:"#BF953F" },
   { id:2, name:"Mercedes-AMG G63", sub:"Satin Black on Red · 577HP V8 Biturbo", year:"2024", color:"Satin Black / Red", cat:"suv", drive:"both",
     feats:["Satin Black on Red","577 HP V8 Biturbo","AMG Performance","G-Manufaktur","Chauffeur Available"],
-    d:895, hr:null, w:null, m:null, badge:"NEW", bc:G,
+    d:895, hr:null, w:null, m:null, badge:"NEW", bc:G, pay:"https://square.link/u/VvHN68qA?src=sheet", dep:1500,
     photos:["g63-01-front.jpg"],
-    g1:"#0a0a0a", g2:"#1a1a1a", acc:"#C0392B" },
-  { id:3, name:"Lamborghini Urus", sub:"Super SUV · Twin-Turbo V8", year:"2023", color:"Nero Black", cat:"exotic", drive:"both",
-    feats:["641 HP Twin-Turbo V8","0-60 in 3.5s","Super SUV","Carbon Package","Chauffeur Available"],
-    d:1200, hr:null, w:null, m:null, badge:"EXOTIC", bc:"#C0392B",
-    photos:["urus-01-front-green.jpg","urus-02-side-green.jpg","urus-04-front-orange.jpg","urus-03-interior.jpg"],
     g1:"#0a0a0a", g2:"#1a1a1a", acc:"#C0392B" },
   { id:4, name:"2026 Corvette C8", sub:"Mid-Engine · Black on Red · Rear Spoiler", year:"2026", color:"Black / Red", cat:"sport", drive:"self",
     feats:["Mid-Engine LT2 V8","495 HP","Black on Red Interior","Rear Spoiler","0-60 in 2.9s","Self-Drive"],
@@ -239,9 +234,34 @@ const CARS = [
     g1:"#0a1428", g2:"#142850", acc:"#2E5BFF" },
   { id:12, name:"Rolls-Royce Cullinan", sub:"Black Badge · V12 Ultra-Luxury", year:"2023", color:"Black / Blue", cat:"exotic", drive:"both",
     feats:["6.75L V12","Black Badge","Starlight Headliner","Chauffeur Available","Ultra-Luxury SUV"],
-    d:2500, hr:null, w:null, m:null, badge:"FLAGSHIP", bc:G,
+    d:2500, hr:null, w:null, m:null, badge:"FLAGSHIP", bc:G, pay:"https://square.link/u/VvHN68qA?src=sheet", dep:1500,
     photos:["cullinan-01-front.jpg","cullinan-02-blue.jpg"],
     g1:"#080808", g2:"#181818", acc:"#BF953F" },
+  { id:13, name:"Lamborghini Urus", sub:"Super SUV · Rosso · Twin-Turbo V8", year:"2023", color:"Rosso Red", cat:"exotic", drive:"both",
+    feats:["641 HP Twin-Turbo V8","0-60 in 3.5s","Rosso Red","Super SUV","Chauffeur Available"],
+    d:1000, hr:null, w:null, m:null, badge:"EXOTIC", bc:"#C0392B", pay:"https://square.link/u/VvHN68qA?src=sheet", dep:1500,
+    photos:["urus-red-01.jpg"],
+    g1:"#0a0a0a", g2:"#1a1a1a", acc:"#C0392B" },
+  { id:14, name:"Lamborghini Urus", sub:"Super SUV · Grigio · Twin-Turbo V8", year:"2023", color:"Grigio Grey", cat:"exotic", drive:"both",
+    feats:["641 HP Twin-Turbo V8","0-60 in 3.5s","Grigio Grey","Blacked-Out Wheels","Chauffeur Available"],
+    d:1095, hr:null, w:null, m:null, badge:"EXOTIC", bc:"#8A8A8A", pay:"https://square.link/u/VvHN68qA?src=sheet", dep:1500,
+    photos:["urus-grey-01.jpg"],
+    g1:"#0a0a0a", g2:"#1a1a1a", acc:"#9A9A9A" },
+  { id:15, name:"Porsche 911 Carrera S", sub:"Shark Blue · Twin-Turbo Flat-Six", year:"2023", color:"Shark Blue", cat:"sport", drive:"self",
+    feats:["Twin-Turbo Flat-Six","Shark Blue","Sport Chrono","0-60 in ~3.5s","Self-Drive"],
+    d:1200, hr:null, w:null, m:null, badge:"ICON", bc:"#2E5BFF",
+    photos:["911-blue-01.jpg"],
+    g1:"#0a1428", g2:"#142850", acc:"#2E5BFF" },
+  { id:16, name:"Mercedes-Maybach S680", sub:"V12 · Two-Tone · First-Class Rear", year:"2023", color:"Black / Silver", cat:"luxury", drive:"both",
+    feats:["6.0L V12 · 621 HP","Two-Tone Black/Silver","Executive Rear Seats","Chauffeur Available","Ultra-Luxury"],
+    d:995, hr:null, w:null, m:null, badge:"FLAGSHIP", bc:G, pay:"https://square.link/u/VvHN68qA?src=sheet", dep:1500,
+    photos:["maybach-s680-01.jpg"],
+    g1:"#080808", g2:"#181818", acc:"#BF953F" },
+  { id:17, name:"Mercedes-Benz GLE 350", sub:"Luxury SUV · 4MATIC · Daily Driver", year:"2022", color:"Black", cat:"suv", drive:"self",
+    feats:["4MATIC All-Wheel Drive","Panoramic Roof","Apple CarPlay","Great Daily Driver","Self-Drive"],
+    d:295, hr:null, w:null, m:null, badge:"VALUE", bc:"#2a2a2a",
+    photos:["gle-350-01.jpg"],
+    g1:"#0a0a0a", g2:"#1a1a1a", acc:"#8A8A8A" },
 ];
 
 const CATS = [
@@ -397,7 +417,7 @@ function FleetCard({ car, per, plabel, price, onBook }) {
         {hasPhotos ? (
           <>
             {car.photos.map((p,i)=>(
-              <img key={i} src={`${CONFIG.PHOTO_PATH}/${p}`} alt={car.name} className={`gallery-img${i===idx?" active":""}`}/>
+              <img key={i} src={`${CONFIG.PHOTO_PATH}/${p}`} alt={car.name} onError={e=>{e.currentTarget.style.display='none';}} className={`gallery-img${i===idx?" active":""}`}/>
             ))}
             {car.photos.length>1 && (
               <>
@@ -447,7 +467,10 @@ function FleetCard({ car, per, plabel, price, onBook }) {
             {car.transfer && <div style={{ fontSize:10, color:"#555", marginTop:4 }}>JFK ${car.transfer.jfk} · EWR ${car.transfer.ewr}</div>}
             {car.minDays && <div style={{ fontSize:10, color:G, marginTop:4 }}>⚠ {car.minDays}-day minimum</div>}
           </div>
-          <button className="btn-gold" style={{ padding:"10px 20px", borderRadius:6, fontSize:11, flexShrink:0 }} onClick={()=>onBook(car,"rental")}>Book Now</button>
+          <div style={{ display:"flex", flexDirection:"column", gap:7, flexShrink:0 }}>
+            <button className="btn-gold" style={{ padding:"10px 20px", borderRadius:6, fontSize:11 }} onClick={()=>onBook(car,"rental")}>Book Now</button>
+            {car.pay && <a href={car.pay} target="_blank" rel="noopener noreferrer" onClick={e=>e.stopPropagation()} style={{ textAlign:"center", padding:"8px 14px", borderRadius:6, fontSize:10, letterSpacing:".05em", textTransform:"uppercase", fontWeight:700, border:`1px solid ${G}`, color:G, textDecoration:"none", whiteSpace:"nowrap" }}>Pay ${car.dep?car.dep.toLocaleString():""} Deposit</a>}
+          </div>
         </div>
       </div>
     </div>
@@ -1132,6 +1155,16 @@ export default function AutoRealm() {
             {["Daily","Weekly","Monthly"].map((p,i)=>(<button key={p} className={`period-btn${per===i?" active":""}`} onClick={()=>setPer(i)}>{p}</button>))}
           </div>
         </div>
+        <a href={CONFIG.WHATSAPP} target="_blank" rel="noopener noreferrer" style={{ display:"block", textDecoration:"none", marginBottom:30 }}>
+          <div style={{ background:"linear-gradient(100deg,#0e0e0e,#141414)", border:`1px solid ${G}33`, borderRadius:14, padding:"22px 26px", display:"flex", alignItems:"center", justifyContent:"space-between", gap:18, flexWrap:"wrap" }}>
+            <div>
+              <div style={{ fontSize:10, letterSpacing:".18em", textTransform:"uppercase", color:G, marginBottom:6 }}>Long-Term Rentals &amp; Leases</div>
+              <div className="sr" style={{ fontSize:19, fontWeight:500, color:"#eee", lineHeight:1.3 }}>Monthly rentals &amp; lease-to-own — from <span style={{color:G}}>$500/week</span></div>
+              <div style={{ fontSize:12.5, color:"#5a5a5a", marginTop:6 }}>Weekly &amp; monthly terms · lease-to-own · corporate &amp; relocation · delivery available</div>
+            </div>
+            <span className="btn-gold" style={{ padding:"12px 26px", borderRadius:6, fontSize:11, flexShrink:0, whiteSpace:"nowrap" }}>Ask About Long-Term →</span>
+          </div>
+        </a>
         <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fill,minmax(340px,1fr))",gap:22}}>
           {filtered.map(car=>(<FleetCard key={car.id} car={car} per={per} plabel={plabel} price={price(car)} onBook={openBook}/>))}
           {cat==="all" && <OnDemandCard onClick={()=>openBook(null,"ondemand")}/>}
@@ -1431,3 +1464,5 @@ export default function AutoRealm() {
     </div>
   );
 }
+
+successfully downloaded text file (SHA: bd853551eb6f3007ffef3800ff0736041589fb51)
