@@ -23,8 +23,8 @@ const CONFIG = {
   PHONE_RAW: "+13477987033",
   INSTAGRAM: "https://www.instagram.com/autorealm.co",
   TIKTOK:    "https://www.tiktok.com/@autorealm_",
-  FACEBOOK:  "https://www.facebook.com/share/r/17Zpkya3B9/",
-  WHATSAPP:  "https://wa.me/13477987033",
+    FACEBOOK:  "https://www.facebook.com/share/1CuBeiRyag/?mibextid=wwXIfr",
+  WHATSAPP:  "https://wa.me/message/ENGZ2SCNYRIJH1",
 
   // 📁 PHOTO PATH (upload car photos to /public/fleet-photos/ in your project)
   PHOTO_PATH: "/fleet-photos",
