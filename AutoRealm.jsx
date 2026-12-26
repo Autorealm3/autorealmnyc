@@ -312,6 +312,8 @@ const SERVICES = [
     desc:"Party buses, limos, Sprinters, jets & more.", svc:"ondemand", target:null },
   { id:"import",    icon:"🌐", label:"Japanese Imports",  seo:"JDM & Exotic Import Service",
     desc:"Source & ship your dream JDM or exotic.", svc:"import", target:"imports" },
+   { id:"aviation", icon:"🛫", label:"Private Aviation", seo:"Private Jets & Empty-Leg Deals", desc:"70+ jets & empty-leg flights nationwide.", svc:"ondemand", target:"realm-network" },
+{ id:"buysell", icon:"🤝", label:"Buy or Sell a Car", seo:"Buy, Sell & Financing", desc:"Source, finance or sell your vehicle.", svc:"ondemand", target:"realm-network" },
 ];
 
 const PROMS = [
@@ -1123,7 +1125,7 @@ export default function AutoRealm() {
       {/* ───── 5 SEO SERVICE BUTTONS ───── */}
       <section id="services" style={{ padding:"0 28px", marginTop:"-30px", marginBottom:"20px", position:"relative", zIndex:5 }}>
         <div style={{ maxWidth:1200, margin:"0 auto" }}>
-          <div style={{ display:"grid", gridTemplateColumns:"repeat(5,1fr)", gap:14 }} className="mob-1col">
+          <div style={{ display:"grid", gridTemplateColumns:"repeat(auto-fit,minmax(160px,1fr))", gap:14 }} className="mob-1col">
             {SERVICES.map(s=>(
               <div key={s.id} onClick={()=> s.target ? scroll(s.target) : openBook(null, s.svc)}
                 style={{ background:"linear-gradient(160deg,rgba(255,255,255,.03),rgba(255,255,255,0))", border:"1px solid #181818", borderRadius:14, padding:"22px 18px", cursor:"pointer", transition:"all .35s cubic-bezier(.23,1,.32,1)", display:"flex", flexDirection:"column", gap:8 }}
