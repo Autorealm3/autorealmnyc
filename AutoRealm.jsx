@@ -447,7 +447,6 @@ function FleetCard({ car, per, plabel, price, onBook }) {
         </div>
       </div>
       <div style={{ padding:"22px 24px" }}>
-        {car.year && <div style={{ ...stag, fontSize:10, marginBottom:5, color:G }}>{car.year}</div>}
         <h3 className="sr" style={{ fontSize:21, fontWeight:500, letterSpacing:".02em", lineHeight:1.2, marginBottom:4 }}>{car.name}</h3>
         <p style={{ fontSize:12, color:"#4a4a4a", letterSpacing:".04em", marginBottom:16 }}>{car.sub}</p>
         <div style={{ display:"flex", flexWrap:"wrap", gap:5, marginBottom:22 }}>
