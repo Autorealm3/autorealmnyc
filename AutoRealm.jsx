@@ -1063,7 +1063,7 @@ export default function AutoRealm() {
       <nav style={{ position:"fixed",top:0,left:0,right:0,zIndex:900,height:68, display:"flex",alignItems:"center",justifyContent:"space-between", padding:"0 32px", background:"rgba(6,6,6,.94)",backdropFilter:"blur(20px)", borderBottom:"1px solid rgba(255,255,255,.04)" }}>
         <div style={{display:"flex",alignItems:"center",gap:12,cursor:"pointer"}} onClick={()=>scroll("hero")}>
           <div style={{ width:38,height:38,borderRadius:"50%", border:`1px solid ${G}`, display:"flex",alignItems:"center",justifyContent:"center", flexShrink:0 }}>
-            <span style={{color:G,fontSize:14,fontFamily:"'Cormorant Garamond',serif",fontWeight:700}}>AR</span>
+            <span style={{color:G,fontSize:14,fontFamily:"'Cormorant Garamond',serif",fontWeight:700}}><svg width="22" height="22" viewBox="0 0 48 48" fill="none"><path d="M6 16l7 7 11-13 11 13 7-7-4 23H10L6 16z" fill={G}/><rect x="11" y="40" width="26" height="3.5" rx="1" fill={G}/></svg></span>
           </div>
           <div>
             <div style={{fontFamily:"'Cormorant Garamond',serif",fontSize:17,fontWeight:600,letterSpacing:".16em",lineHeight:1.1}}>AUTO REALM</div>
@@ -1097,7 +1097,8 @@ export default function AutoRealm() {
         <div className="fu1" style={{...stag,marginBottom:18}}>New York City's Premier Luxury Experience</div>
         <h1 className="sr fu2" style={{ fontSize:"clamp(70px,16vw,148px)", fontWeight:300, letterSpacing:"0.1em", lineHeight:.9, marginBottom:4 }}>AUTO</h1>
         <h1 className="sr fu2 gold-text" style={{ fontSize:"clamp(70px,16vw,148px)", fontWeight:700, letterSpacing:"0.1em", lineHeight:.9, marginBottom:36 }}>REALM</h1>
-        <p className="fu3" style={{fontSize:"clamp(14px,2vw,16px)",color:"#555",maxWidth:480,lineHeight:1.85,letterSpacing:".02em",marginBottom:48}}>Exotic rentals, elite chauffeur services & Japanese imports — where every drive is an experience.</p>
+        <p className="fu3" style={{fontSize:"clamp(14px,2vw,16px)",color:"#555",maxWidth:480,lineHeight:1.85,letterSpacing:".02em",marginBottom:0}}>Exotic rentals, elite chauffeur services, leasing, car sales & Japanese imports — where every drive is an experience.</p>
+         <p className="fu3" style={{fontSize:11.5,color:G,maxWidth:600,lineHeight:1.7,letterSpacing:".16em",textTransform:"uppercase",fontWeight:500,marginTop:14,marginBottom:46}}>Now serving NYC · New Jersey (HQ) · CT · PA · DMV — delivered to your door</p>
         <div className="fu4" style={{display:"flex",gap:14,flexWrap:"wrap",justifyContent:"center"}}>
           <button className="btn-gold" style={{padding:"14px 38px",borderRadius:8,fontSize:12}} onClick={()=>scroll("fleet")}>Explore Fleet</button>
           <button className="btn-ghost" style={{padding:"14px 38px",borderRadius:8,fontSize:12}} onClick={()=>openBook(null,"chauffeur")}>Book Chauffeur</button>
@@ -1108,7 +1109,7 @@ export default function AutoRealm() {
             ["⭐ 5-Star","Trusted by 500+ clients"],
             ["50+","Cars · Fleet + On-Demand"],
             ["24/7","Same-Day Availability"],
-            ["NYC · NJ · DMV","Delivered to Your Door"],
+            ["NYC · NJ · CT · PA · DMV","Delivered to Your Door"],
           ].map(([n,l],i)=>(
             <div key={l} style={{ padding:"24px 36px",textAlign:"center", borderRight:i<3?"1px solid rgba(255,255,255,.05)":"none", flex:"1 1 auto" }}>
               <div className="sr gold-text" style={{fontSize:24,fontWeight:600,lineHeight:1.1}}>{n}</div>
