@@ -1045,7 +1045,7 @@ export default function AutoRealm() {
     setMNav(false);
   };
 
-  const filtered = cat==="all" ? CARS : CARS.filter(c=>c.cat===cat);
+    const ORDER=[13,14,18,16,15,12,2,1,4,5,6,7,9,10,11,8,17]; const filtered=(cat==="all"?CARS:CARS.filter(c=>c.cat===cat)).slice().sort((a,b)=>ORDER.indexOf(a.id)-ORDER.indexOf(b.id));
 
   const price = car => {
     if(per===0) return car.d?`$${car.d.toLocaleString()}`:"—";
