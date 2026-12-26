@@ -1300,22 +1300,10 @@ export default function AutoRealm() {
             <div style={stag}>Special Occasions</div>
             <div style={divider}/>
             <h2 className="sr" style={stitle}>Prom & Event<br/>Packages</h2>
-            <p style={{color:"#4a4a4a",fontSize:15,marginTop:12,maxWidth:500,lineHeight:1.8}}>All-inclusive packages: vehicle, chauffeur, and photoshoot time. Arrive like you own it.</p>
+                     
+<p style={{color:"#4a4a4a",fontSize:15,marginTop:12,maxWidth:500,lineHeight:1.8}}>All-inclusive packages: vehicle, chauffeur, and photoshoot time. Arrive like you own it.</p>
           </div>
-          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fill,minmax(250px,1fr))",gap:18}}>
-            {PROMS.map(p=>(
-              <div key={p.car} style={{ background:"#0d0d0d",border:"1px solid #181818",borderRadius:12, padding:"26px",boxShadow:"0 4px 16px rgba(0,0,0,.4)" }}>
-                <div className="sr" style={{fontSize:18,fontWeight:500,marginBottom:18,lineHeight:1.3,letterSpacing:".02em"}}>{p.car}</div>
-                {[{l:"2hr Shoot + Transfer",v:p.p2},{l:"4hr Shoot + Transfer",v:p.p4}].map(pkg=>(
-                  <div key={pkg.l} style={{ display:"flex",justifyContent:"space-between",alignItems:"center", padding:"14px 0",borderBottom:"1px solid #161616" }}>
-                    <span style={{fontSize:12,color:"#555"}}>{pkg.l}</span>
-                    <span className="sr gold-text" style={{fontSize:22,fontWeight:600}}>${pkg.v}</span>
-                  </div>
-                ))}
-                <button className="btn-ghost" style={{width:"100%",marginTop:20,padding:"10px",borderRadius:6,fontSize:11}} onClick={()=>openBook(null,"chauffeur")}>Book This Package</button>
-              </div>
-            ))}
-          </div>
+          <div style={{ background:"#0d0d0d",border:"1px solid #181818",borderRadius:14, padding:"34px 32px", maxWidth:620 }}><div style={{ display:"flex",justifyContent:"space-between",alignItems:"center", padding:"16px 0",borderBottom:"1px solid #161616" }}><div><div style={{fontSize:14,color:"#ddd",fontWeight:500}}>With Cameraman</div><div style={{fontSize:12,color:"#555",marginTop:3}}>2-hour minimum · +$10 per picture</div></div><span className="sr gold-text" style={{fontSize:26,fontWeight:600,whiteSpace:"nowrap"}}>$250/hr</span></div><div style={{ display:"flex",justifyContent:"space-between",alignItems:"center", padding:"16px 0",borderBottom:"1px solid #161616" }}><div><div style={{fontSize:14,color:"#ddd",fontWeight:500}}>Without Cameraman</div><div style={{fontSize:12,color:"#555",marginTop:3}}>2-hour minimum</div></div><span className="sr gold-text" style={{fontSize:26,fontWeight:600,whiteSpace:"nowrap"}}>$200/hr</span></div><p style={{fontSize:12.5,color:"#777",lineHeight:1.7,margin:"18px 0 0"}}>Available on any car — <span style={{color:G}}>except Maybach, Rolls-Royce and Lamborghini Urus</span>. For those, email or contact us for rates.</p><button className="btn-gold" style={{width:"100%",marginTop:22,padding:"13px",borderRadius:8,fontSize:12}} onClick={()=>openBook(null,"chauffeur")}>Book a Photoshoot →</button></div>
         </div>
       </section>
 
