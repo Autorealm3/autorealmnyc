@@ -584,6 +584,9 @@ function BookModal({ open, onClose, initCar, initSvc }) {
       if (form.insuranceDoc) files.insurance_proof = form.insuranceDoc;
     }
     await sendLead(payload, files);
+    if (typeof window !== "undefined" && window.fbq) {
+      window.fbq("track", "Lead", { content_name: payload.type, content_category: form.service });
+    }
     setSubmitting(false);
     setSuccess(true);
   };
