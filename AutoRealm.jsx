@@ -184,48 +184,48 @@ const CARS = [
   { id:1, name:"Mercedes-Benz S580 AMG", sub:"Long Wheelbase · Reclining Package", year:"2024", color:"Obsidian Black", cat:"luxury", drive:"both",
     feats:["S63 AMG Wheels","Reclining Rear Seats","LWB Extended","Cognac Interior","Chauffeur Available"],
     d:495, hr:145, w:3000, m:12000, badge:"FLAGSHIP", bc:G,
-    photos:["s580-01-front-day.jpg","s580-03-side-day.jpg","s580-07-interior-red.jpg","s580-06-rear-night.jpg","s580-04-interior-cognac.jpg"],
+    photos:["s580-hero.jpg","s580-01-front-day.jpg","s580-03-side-day.jpg","s580-07-interior-red.jpg","s580-06-rear-night.jpg","s580-04-interior-cognac.jpg"],
     g1:"#080808", g2:"#181818", acc:"#BF953F" },
   { id:2, name:"Mercedes-AMG G63", sub:"Satin Black on Red · 577HP V8 Biturbo", year:"2024", color:"Satin Black / Red", cat:"suv", drive:"both",
     feats:["Satin Black on Red","577 HP V8 Biturbo","AMG Performance","G-Manufaktur","Chauffeur Available"],
     d:895, hr:null, w:null, m:null, badge:"NEW", bc:G, pay:"https://square.link/u/VvHN68qA?src=sheet", dep:1500,
-    photos:["g63-01-front.jpg"],
+    photos:["g63-hero.jpg","g63-01-front.jpg"],
     g1:"#0a0a0a", g2:"#1a1a1a", acc:"#C0392B" },
   { id:4, name:"2026 Corvette C8", sub:"Mid-Engine · Black on Red · Rear Spoiler", year:"2026", color:"Black / Red", cat:"sport", drive:"self",
     feats:["Mid-Engine LT2 V8","495 HP","Black on Red Interior","Rear Spoiler","0-60 in 2.9s","Self-Drive"],
     d:500, hr:null, w:null, m:null, badge:"NEW 2026", bc:"#E63946",
-    photos:["corvette-01-front.jpg","corvette-02-side.jpg","corvette-03-rear-spoiler.jpg"],
+    photos:["corvette-hero.jpg","corvette-01-front.jpg","corvette-02-side.jpg","corvette-03-rear-spoiler.jpg"],
     g1:"#0e0e0e", g2:"#1a1a1a", acc:"#E63946" },
   { id:5, name:"Range Rover SV", sub:"White on Black · Long Wheelbase", year:"2026", color:"White / Black", cat:"suv", drive:"both",
     feats:["SV Flagship","White on Black","Long Wheelbase","Executive Rear Seats","Chauffeur Available"],
     d:null, hr:200, w:null, m:null, badge:"FLAGSHIP SUV", bc:G,
     transfer:{ jfk:250, ewr:300 },
-    photos:["rrsv-01-front.jpg"],
+    photos:["rrsv-hero.jpg","rrsv-01-front.jpg"],
     g1:"#0a0a0a", g2:"#181818", acc:"#BF953F" },
   { id:6, name:"Cadillac Escalade ESV", sub:"Premium Luxury · 7-Passenger", year:"2026", color:"Obsidian Black", cat:"suv", drive:"both",
     feats:["Premium Luxury ESV","7 Passenger","Self-Drive or Chauffeur","Airport Transfers","Super Cruise"],
     d:500, hr:150, w:null, m:null, badge:"NEW", bc:G,
-    photos:["escalade-01-front.jpg","escalade-02-rear.jpg"],
+    photos:["escalade-hero.jpg","escalade-01-front.jpg","escalade-02-rear.jpg"],
     g1:"#080808", g2:"#161616", acc:"#BF953F" },
   { id:7, name:"BMW M3 Competition", sub:"Stage 1 Tune · Starlight Headliner", year:"2023", color:"Black", cat:"sport", drive:"self",
     feats:["Stage 1 Tuned","Starlight Headliner","510+ HP","Competition Package","Self-Drive"],
     d:495, hr:null, w:null, m:null, badge:"STAGE 1", bc:"#3A5BDB",
-    photos:["m3-01-hero.jpg","m3-02-front.jpg","m3-03-rear.jpg","m3-04-interior.jpg"],
+    photos:["m3-hero.jpg","m3-01-hero.jpg","m3-02-front.jpg","m3-03-rear.jpg","m3-04-interior.jpg"],
     g1:"#060810", g2:"#0e1020", acc:"#3A5BDB" },
   { id:8, name:"Polaris Slingshot GT", sub:"Limited Edition · #03 of 298 Worldwide", year:"2020", color:"Venom Green", cat:"exotic", drive:"self",
     feats:["#03 of 298 Worldwide","Underglow Lighting","GT Limited Edition","Open-Cockpit","2-Day Minimum"],
     d:300, hr:null, w:2000, m:8000, badge:"#03 / 298 WORLD", bc:"#39FF14", minDays:2,
-    photos:["slingshot-01-front-day.jpg","slingshot-02-side-day.jpg","slingshot-04-underglow-multi.jpg","slingshot-06-underglow-blue.jpg"],
+    photos:["slingshot-hero.jpg","slingshot-01-front-day.jpg","slingshot-02-side-day.jpg","slingshot-04-underglow-multi.jpg","slingshot-06-underglow-blue.jpg"],
     g1:"#040e04", g2:"#081c08", acc:"#39FF14" },
   { id:9, name:"Mercedes-Benz C63S AMG", sub:"V8 Biturbo · AMG Performance Coupe", year:"2019", color:"Diamond White", cat:"sport", drive:"self",
     feats:["V8 Biturbo 503 HP","Red & Black AMG Interior","AMG Performance Seats","Panoramic Roof","Star Lights Roof"],
     d:400, hr:null, w:2500, m:9000, badge:"✦ STARLIGHT ROOF",
-    photos:["c63s-01-nyc-lv.jpg","c63s-02-front-day.jpg","c63s-05-rear.jpg","c63s-04-interior.jpg"],
+    photos:["c63s-hero.jpg","c63s-01-nyc-lv.jpg","c63s-02-front-day.jpg","c63s-05-rear.jpg","c63s-04-interior.jpg"],
     g1:"#0e0e0e", g2:"#1a1a1a", acc:"#E63946" },
   { id:10, name:"BMW M850i Coupe", sub:"Fully Blacked Out · M Performance", year:"2019", color:"Triple Black", cat:"sport", drive:"self",
     feats:["Fully Blacked Out","M Sport Package","Crystal Shifter","Cognac Interior","523 HP V8"],
     d:350, hr:null, w:2250, m:9000, badge:null,
-    photos:["m850-01-hero-day.jpg","m850-02-rear-day.jpg","m850-06-headlight.jpg","m850-05-interior.jpg"],
+    photos:["m850-hero.jpg","m850-01-hero-day.jpg","m850-02-rear-day.jpg","m850-06-headlight.jpg","m850-05-interior.jpg"],
     g1:"#060810", g2:"#0e1020", acc:"#3A5BDB" },
   { id:11, name:"Range Rover Sport SVR", sub:"Estoril Blue · Supercharged V8 575HP", year:"2017", color:"Estoril Blue", cat:"suv", drive:"self",
     feats:["Supercharged V8 575HP","SVR Performance Seats","Panoramic Roof","Carbon Trim","Active Sport Exhaust"],
@@ -235,34 +235,34 @@ const CARS = [
   { id:12, name:"Rolls-Royce Cullinan", sub:"Black Badge · V12 Ultra-Luxury", year:"2023", color:"Black / Blue", cat:"exotic", drive:"both",
     feats:["6.75L V12","Black Badge","Starlight Headliner","Chauffeur Available","Ultra-Luxury SUV"],
     d:2500, hr:null, w:null, m:null, badge:"FLAGSHIP", bc:G, pay:"https://square.link/u/VvHN68qA?src=sheet", dep:1500,
-    photos:["cullinan-01-front.jpg","cullinan-02-blue.jpg"],
+    photos:["cullinan-hero.jpg","cullinan-01-front.jpg","cullinan-02-blue.jpg"],
     g1:"#080808", g2:"#181818", acc:"#BF953F" },
   { id:13, name:"Lamborghini Urus", sub:"Super SUV · Rosso · Twin-Turbo V8", year:"2023", color:"Rosso Red", cat:"exotic", drive:"both",
     feats:["641 HP Twin-Turbo V8","0-60 in 3.5s","Rosso Red","Super SUV","Chauffeur Available"],
     d:1000, hr:null, w:null, m:null, badge:"EXOTIC", bc:"#C0392B", pay:"https://square.link/u/VvHN68qA?src=sheet", dep:1500,
-    photos:["urus-red-01.jpg"],
+    photos:["urus-red-hero.jpg","urus-red-01.jpg"],
     g1:"#0a0a0a", g2:"#1a1a1a", acc:"#C0392B" },
   { id:14, name:"Lamborghini Urus", sub:"Super SUV · Grigio · Twin-Turbo V8", year:"2023", color:"Grigio Grey", cat:"exotic", drive:"both",
     feats:["641 HP Twin-Turbo V8","0-60 in 3.5s","Grigio Grey","Blacked-Out Wheels","Chauffeur Available"],
     d:1095, hr:null, w:null, m:null, badge:"EXOTIC", bc:"#8A8A8A", pay:"https://square.link/u/VvHN68qA?src=sheet", dep:1500,
-    photos:["urus-grey-01.jpg"],
+    photos:["urus-grey-hero.jpg","urus-grey-01.jpg"],
     g1:"#0a0a0a", g2:"#1a1a1a", acc:"#9A9A9A" },
   { id:15, name:"Porsche 911 Carrera S", sub:"Shark Blue · Twin-Turbo Flat-Six", year:"2023", color:"Shark Blue", cat:"sport", drive:"self",
     feats:["Twin-Turbo Flat-Six","Shark Blue","Sport Chrono","0-60 in ~3.5s","Self-Drive"],
     d:1200, hr:null, w:null, m:null, badge:"ICON", bc:"#2E5BFF",
-    photos:["911-blue-01.jpg"],
+    photos:["911-hero.jpg","911-blue-01.jpg"],
     g1:"#0a1428", g2:"#142850", acc:"#2E5BFF" },
   { id:16, name:"Mercedes-Maybach S680", sub:"V12 · Two-Tone · First-Class Rear", year:"2023", color:"Black / Silver", cat:"luxury", drive:"both",
     feats:["6.0L V12 · 621 HP","Two-Tone Black/Silver","Executive Rear Seats","Chauffeur Available","Ultra-Luxury"],
     d:995, hr:null, w:null, m:null, badge:"FLAGSHIP", bc:G, pay:"https://square.link/u/VvHN68qA?src=sheet", dep:1500,
-    photos:["maybach-s680-01.jpg"],
+    photos:["maybach-s680-hero.jpg","maybach-s680-01.jpg"],
     g1:"#080808", g2:"#181818", acc:"#BF953F" },
   { id:17, name:"Mercedes-Benz GLE 350", sub:"Luxury SUV · 4MATIC · Daily Driver", year:"2022", color:"Black", cat:"suv", drive:"self",
     feats:["4MATIC All-Wheel Drive","Panoramic Roof","Apple CarPlay","Great Daily Driver","Self-Drive"],
     d:295, hr:null, w:null, m:null, badge:"VALUE", bc:"#2a2a2a",
-    photos:["gle-350-01.jpg"],
+    photos:["gle-hero.jpg","gle-350-01.jpg"],
     g1:"#0a0a0a", g2:"#1a1a1a", acc:"#8A8A8A" },
-   { id:18, name:"Mercedes-Maybach GLS 600", sub:"Two-Tone · V8 Biturbo · First-Class SUV", year:"2023", color:"Black / Gold", cat:"suv", drive:"both", feats:["4.0L V8 Biturbo · 558 HP","Two-Tone Black/Gold","E-Active Body Control","Executive Rear Seats","Chauffeur Available"], d:1295, hr:null, w:null, m:null, badge:"FLAGSHIP", bc:G, pay:"https://square.link/u/VvHN68qA?src=sheet", dep:1500, photos:["gls-maybach-01.jpg"], g1:"#080808", g2:"#181818", acc:"#BF953F" },
+   { id:18, name:"Mercedes-Maybach GLS 600", sub:"Two-Tone · V8 Biturbo · First-Class SUV", year:"2023", color:"Black / Gold", cat:"suv", drive:"both", feats:["4.0L V8 Biturbo · 558 HP","Two-Tone Black/Gold","E-Active Body Control","Executive Rear Seats","Chauffeur Available"], d:1295, hr:null, w:null, m:null, badge:"FLAGSHIP", bc:G, pay:"https://square.link/u/VvHN68qA?src=sheet", dep:1500, photos:["gls-maybach-hero.jpg","gls-maybach-01.jpg"], g1:"#080808", g2:"#181818", acc:"#BF953F" },
 ];
 
 const CATS = [
@@ -1091,9 +1091,17 @@ export default function AutoRealm() {
       )}
 
       <section id="hero" style={{ minHeight:"100vh", display:"flex",flexDirection:"column",alignItems:"center",justifyContent:"center", textAlign:"center",padding:"130px 24px 80px", position:"relative",overflow:"hidden" }}>
+        {/* ───── BUILT-IN HERO VIDEO (drop public/hero.mp4 to activate; poster shows until then) ───── */}
+        <video className="hero-vid" autoPlay muted loop playsInline poster="/fleet-photos/s580-hero.jpg"
+          style={{position:"absolute",inset:0,width:"100%",height:"100%",objectFit:"cover",zIndex:0,pointerEvents:"none"}}>
+          <source src="/hero.mp4" type="video/mp4"/>
+        </video>
+        <div style={{position:"absolute",inset:0,zIndex:1,pointerEvents:"none",background:"rgba(6,6,6,.5)"}}/>
+        <div style={{position:"absolute",inset:0,zIndex:1,pointerEvents:"none",background:"linear-gradient(to bottom, rgba(6,6,6,.6) 0%, rgba(6,6,6,.12) 28%, rgba(6,6,6,.4) 62%, rgba(6,6,6,.92) 86%, #060606 100%)"}}/>
         <div style={{position:"absolute",inset:0,background:"radial-gradient(ellipse 90% 60% at 50% 35%, rgba(191,149,63,.07) 0%, transparent 65%)",pointerEvents:"none"}}/>
         <div style={{position:"absolute",inset:0,opacity:.025,backgroundImage:"linear-gradient(rgba(255,255,255,1) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,1) 1px,transparent 1px)",backgroundSize:"50px 50px",pointerEvents:"none"}}/>
         <div style={{position:"absolute",bottom:0,left:0,right:0,height:280,background:"linear-gradient(to top,#060606,transparent)",pointerEvents:"none"}}/>
+        <div className="hero-content" style={{position:"relative",zIndex:3,display:"flex",flexDirection:"column",alignItems:"center",width:"100%"}}>
         <div className="fu1" style={{...stag,marginBottom:18}}>New York City's Premier Luxury Experience</div>
         <h1 className="sr fu2" style={{ fontSize:"clamp(70px,16vw,148px)", fontWeight:300, letterSpacing:"0.1em", lineHeight:.9, marginBottom:4 }}>AUTO</h1>
         <h1 className="sr fu2 gold-text" style={{ fontSize:"clamp(70px,16vw,148px)", fontWeight:700, letterSpacing:"0.1em", lineHeight:.9, marginBottom:36 }}>REALM</h1>
@@ -1117,7 +1125,8 @@ export default function AutoRealm() {
             </div>
           ))}
         </div>
-        <div style={{position:"absolute",bottom:36,left:"50%",transform:"translateX(-50%)",animation:"pulse 2.5s infinite",display:"flex",flexDirection:"column",alignItems:"center",gap:8}}>
+        </div>
+        <div style={{position:"absolute",bottom:36,left:"50%",transform:"translateX(-50%)",zIndex:3,animation:"pulse 2.5s infinite",display:"flex",flexDirection:"column",alignItems:"center",gap:8}}>
           <div style={{width:1,height:50,background:`linear-gradient(to bottom,transparent,${G}55)`}}/>
           <span style={{fontSize:9,letterSpacing:".25em",color:"#333",textTransform:"uppercase"}}>Scroll</span>
         </div>
