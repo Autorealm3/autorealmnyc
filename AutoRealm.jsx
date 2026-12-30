@@ -230,7 +230,7 @@ const CARS = [
   { id:11, name:"Range Rover Sport SVR", sub:"Estoril Blue · Supercharged V8 575HP", year:"2017", color:"Estoril Blue", cat:"suv", drive:"self",
     feats:["Supercharged V8 575HP","SVR Performance Seats","Panoramic Roof","Carbon Trim","Active Sport Exhaust"],
     d:375, hr:null, w:2500, m:10000, badge:null,
-    photos:["svr-01-front.jpg","svr-02-side.jpg","svr-03-rear.jpg","svr-04-seats.jpg"],
+    photos:["svr-hero.jpg","svr-01-front.jpg","svr-02-side.jpg","svr-03-rear.jpg","svr-04-seats.jpg"],
     g1:"#0a1428", g2:"#142850", acc:"#2E5BFF" },
   { id:12, name:"Rolls-Royce Cullinan", sub:"Black Badge · V12 Ultra-Luxury", year:"2023", color:"Black / Blue", cat:"exotic", drive:"both",
     feats:["6.75L V12","Black Badge","Starlight Headliner","Chauffeur Available","Ultra-Luxury SUV"],
